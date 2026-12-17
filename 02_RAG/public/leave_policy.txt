@@ -1,0 +1,20 @@
+# Employee Leave Policy
+
+## 1. Annual Leave (Paid Time Off - PTO)
+All full-time employees are entitled to 20 days of paid annual leave per calendar year.
+Leave requests exceeding 3 consecutive business days must be submitted at least 2 weeks in advance.
+
+## 2. Sick Leave
+Employees receive 10 days of paid sick leave annually.
+A medical certificate is required for absences longer than 2 consecutive working days.
+
+## 3. Work From Home (Remote Work Policy)
+Employees may work remotely up to 2 days per week with team lead approval.
+Core working hours are 10:00 AM to 5:00 PM local time.
+
+## 4. Parental Leave
+Primary caregivers are eligible for 16 weeks of fully paid parental leave.
+Secondary caregivers receive 4 weeks of fully paid leave.
+
+## 5. Expense Reimbursement
+All business-related expenses (travel, software licenses, meals during client meetings) must be filed via the employee portal by the 25th of each month with valid receipts.

@@ -1,0 +1,3 @@
+[submodule "RAG/public/clef_handbook"]
+	path = RAG/public/clef_handbook
+	url = https://github.com/clef/handbook.git

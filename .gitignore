@@ -1,0 +1,32 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Secrets (keep .env.example files)
+.env
+.env.*
+!.env.example
+
+# Local vector stores / generated data
+*chroma_db/
+
+# Personal notes (not published)
+Deep Dive/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.log
